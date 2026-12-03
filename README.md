@@ -1,7 +1,7 @@
 # ⚡ MCPForge Enterprise™ — Model Context Protocol (MCP) Server Starter
 
 > **Connect AI Reasoning Engines Directly to Databases, APIs, and Tools**  
-> *Pro Edition (5 Production Enterprise Tools + SSE + Stdio):* [Get MCPForge Enterprise ($47) ↗](https://notionmaster001.gumroad.com/l/zglaxs) · *Live Portal:* [notion-master-showcase.vercel.app](https://notion-master-showcase.vercel.app/product/mcpforge-enterprise)
+> *Pro Edition (5 Production Enterprise Tools + SSE + Stdio):* [Get MCPForge Enterprise ($47) ↗](https://notionmaster001.gumroad.com/l/zglaxs) · *Live Portal:* [notion-master-showcase-two.vercel.app](https://notion-master-showcase-two.vercel.app/product/mcpforge-enterprise)
 
 ---
 
